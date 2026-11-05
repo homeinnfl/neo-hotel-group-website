@@ -76,7 +76,7 @@ function showSources() {
   $('more-calendars').hidden=!nearby.length;
   for(const c of nearby){
     const a=document.createElement('a');a.href=c.url;a.target='_blank';a.rel='noopener';
-    a.append(text('span',c.category,'venue-category'),text('strong',c.name),text('small',distanceLabel(c)),text('span','Browse calendar ↗','venue-cta'));directory.append(a);
+    a.append(text('span',c.category,'venue-category'),text('strong',c.name),text('small',distanceLabel(c)),text('span','Browse calendar ↗︎','venue-cta'));directory.append(a);
   }
 }
 async function load() {

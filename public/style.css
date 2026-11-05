@@ -61,3 +61,6 @@
 }
 
 .service-statement{font-weight:500}
+
+/* Keep the mobile location strip free of decorative emoji-like separators. */
+@media (max-width: 800px) { .location-strip i { display: none; } }

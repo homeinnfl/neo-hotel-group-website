@@ -197,11 +197,11 @@ const SETTINGS = {
       $('done').hidden=false;
       $('done').focus();
       $('done').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
-      btn.disabled=false; btn.textContent=SETTINGS.ENDPOINT?'Send request':'Prepare email request ↗';
+      btn.disabled=false; btn.textContent=SETTINGS.ENDPOINT?'Send request':'Prepare email request ↗︎';
     } catch (err) {
       $('formErr').textContent = (err && err.message && !/fetch|network/i.test(err.message) ? err.message + ' ' : '') +
         'Your request was not sent. Check your connection and try again, or call the hotel directly.';
-      btn.disabled = false; btn.textContent = SETTINGS.ENDPOINT?'Send request':'Prepare email request ↗';
+      btn.disabled = false; btn.textContent = SETTINGS.ENDPOINT?'Send request':'Prepare email request ↗︎';
     }
   });
 
