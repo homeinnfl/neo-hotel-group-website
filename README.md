@@ -62,6 +62,6 @@ The group inquiry page uses NEO's custom planning form. Visitors prepare a detai
 
 ### Netlify
 
-Netlify form detection is enabled. The HTML declares the `neo-careers` multipart form with a honeypot. Submissions and résumé attachments appear in the site’s **Forms** dashboard. Configure an email notification to `rickesh@neohotelgroup.com` there if desired; notifications are not configured by this source export. Netlify Forms usage limits apply. Native Netlify Forms handles the upload; the optional Sites application backend is not used on Netlify. Official setup: https://docs.netlify.com/manage/forms/setup/ .
+Netlify form detection is enabled. The HTML declares the `neo-careers` multipart form with a honeypot. Submissions and résumé attachments appear in the site’s **Forms** dashboard. Configure an email notification to `info@neohotelgroup.com` there if desired; notifications are not configured by this source export. Netlify Forms usage limits apply. Native Netlify Forms handles the upload; the optional Sites application backend is not used on Netlify. Official setup: https://docs.netlify.com/manage/forms/setup/ .
 
 No applicant data is stored in browser localStorage. Netlify handles application storage and résumé uploads through its Forms service.
