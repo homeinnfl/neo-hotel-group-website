@@ -54,7 +54,7 @@ npm run preview
 
 Open http://127.0.0.1:4174/events.html. The preview invokes the same handler used on Netlify. Automated tests cover the radius boundary, daylight-saving changes, feed adapters, dates, pagination, private/unsafe entries, deduplication and outages.
 
-The group inquiry page uses NEO's custom planning form. Visitors can prepare a detailed request for `rickesh@neohotelgroup.com` or call the group inquiry agent directly at `(407) 378-1692`. The homepage includes a four-property slideshow, unobstructed property photos, and redesigned local guides. Careers applications are implemented as described below. Google Fonts require internet access.
+The group inquiry page uses NEO's custom planning form. Visitors prepare a detailed request and email it to `info@neohotelgroup.com`. The homepage includes a four-property slideshow, unobstructed property photos, and redesigned local guides. Careers applications are implemented as described below. Google Fonts require internet access.
 
 ## Careers applications
 

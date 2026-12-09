@@ -22,12 +22,6 @@
 .group-form-heading .eyebrow{color:#8f5a17;margin-bottom:16px;font-size:10px}
 .group-form-heading h2{font-size:48px;font-weight:400;margin-bottom:16px}
 .group-form-heading>p:last-child{font-size:13px;color:var(--muted);max-width:52ch;margin:0}
-.group-callout{display:flex;align-items:center;justify-content:space-between;gap:28px;background:#e7e8dd;padding:22px 24px;margin:0 0 36px}
-.group-callout>div{display:grid;gap:4px}
-.group-callout>div>span{font-size:.75rem;font-weight:600;letter-spacing:.12em;color:#8f5a17}
-.group-callout p{font-size:.9375rem;color:var(--muted);margin:0}
-.group-callout>a{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:48px;border-bottom:1px solid var(--navy);font-family:Jost,sans-serif;font-size:1.25rem;font-weight:500;text-decoration:none;white-space:nowrap}
-.group-callout>a>span{font-size:1.25rem}
 #gbr{display:grid;gap:36px}
 #gbr fieldset{border:0;border-top:1px solid #a7bbbc;padding:24px 0 0;margin:0;min-width:0;display:grid;gap:22px}
 #gbr legend{font-family:Jost,sans-serif;font-weight:400;font-size:27px;letter-spacing:-.025em;padding:0 16px 0 0;margin-bottom:4px}
@@ -82,7 +76,6 @@
 .group-secondary{border:0;border-bottom:1px solid var(--navy);color:var(--navy);background:none;font:inherit;font-size:13px;min-height:44px;padding:8px 0;margin-top:12px}
 @media(max-width:900px){.group-layout{grid-template-columns:1fr;gap:36px;padding-top:48px}.group-intro{position:static}.group-intro h2 br{display:none}.group-intro h2{font-size:40px}.group-intro>p{max-width:55ch}.group-intro-note{display:none}.group-intro .group-small{margin-bottom:0}.group-form-heading{padding-top:32px;border-top:1px solid var(--line)}}
 @media(max-width:600px){.group-hero{padding:40px 0 32px}.group-hero h1{font-size:clamp(70px,18vw,108px);margin:28px 0 32px}.group-hero-bottom{align-items:start;flex-direction:column;gap:20px}.group-hero-bottom p{font-size:14px}.group-hero-bottom a{font-size:13px}.group-layout{padding-bottom:56px}.group-form-heading h2{font-size:40px}#gbr .grid2,#gbr .mix{grid-template-columns:1fr}#gbr input:not([type=checkbox]):not([type=radio]),#gbr select,#gbr textarea{font-size:16px}#gbr .send{width:100%;text-align:center}.group-done{padding:24px}.group-done h2{font-size:36px}.group-intro h2{font-size:36px}}
-@media(max-width:600px){.group-callout{align-items:start;flex-direction:column;gap:14px;padding:20px}.group-callout>a{width:100%;font-size:1.125rem}}
 
 /* Larger supporting type for group planners and form completion. */
 .group-intro .eyebrow,.group-intro-note span,.group-form-heading .eyebrow,#gbr legend>span{font-size:.75rem}
