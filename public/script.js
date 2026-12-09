@@ -9,9 +9,9 @@ const year=document.querySelector('#year');if(year)year.textContent=new Date().g
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
 const slides=[...document.querySelectorAll('.hero-slide')];
 if(slides.length){
- const captions=['Home2 Suites · Stow Akron','Comfort Inn & Suites · Cuyahoga Falls','Comfort Inn & Suites · Akron South','SpringHill Suites · Canton'];
+ const captions=['SpringHill Suites · Canton','Home2 Suites · Stow Akron','Comfort Inn & Suites · Cuyahoga Falls','Comfort Inn & Suites · Akron South'];
  const hero=document.querySelector('.hero'),pause=document.querySelector('#slide-pause');
- let current=Math.floor(Math.random()*slides.length),playing=!reducedMotion.matches,timer=null,hovered=false;
+ let current=0,playing=!reducedMotion.matches,timer=null,hovered=false;
  function setButton(){pause.textContent=playing?'Ⅱ':'▶︎';pause.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow');}
  function schedule(){clearTimeout(timer);if(playing&&!document.hidden&&!hovered&&!hero.contains(document.activeElement))timer=setTimeout(()=>{show(current+1);schedule();},6500);}
  function show(index){current=(index+slides.length)%slides.length;slides.forEach((slide,i)=>{slide.classList.toggle('is-active',i===current);slide.setAttribute('aria-hidden',String(i!==current));});document.querySelector('#slide-count').textContent=`${String(current+1).padStart(2,'0')} / 04`;document.querySelector('#slide-caption').textContent=captions[current];}
