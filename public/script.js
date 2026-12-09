@@ -14,7 +14,7 @@ if(slides.length){
  let current=0,playing=!reducedMotion.matches,timer=null,hovered=false;
  function setButton(){pause.textContent=playing?'Ⅱ':'▶︎';pause.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow');}
  function schedule(){clearTimeout(timer);if(playing&&!document.hidden&&!hovered&&!hero.contains(document.activeElement))timer=setTimeout(()=>{show(current+1);schedule();},6500);}
- function show(index){current=(index+slides.length)%slides.length;slides.forEach((slide,i)=>{slide.classList.toggle('is-active',i===current);slide.setAttribute('aria-hidden',String(i!==current));});document.querySelector('#slide-count').textContent=`${String(current+1).padStart(2,'0')} / 04`;document.querySelector('#slide-caption').textContent=captions[current];}
+ function show(index){current=(index+slides.length)%slides.length;slides.forEach((slide,i)=>{slide.classList.toggle('is-active',i===current);slide.setAttribute('aria-hidden',String(i!==current));});document.querySelector('#slide-count').textContent=`${String(current+1).padStart(2,'0')} / 04`;document.querySelector('#slide-caption').textContent=captions[current];const tag=document.querySelector('#slide-tag');if(tag)tag.hidden=current!==0;}
  document.querySelector('#slide-prev').addEventListener('click',()=>{show(current-1);schedule();});
  document.querySelector('#slide-next').addEventListener('click',()=>{show(current+1);schedule();});
  pause.addEventListener('click',()=>{playing=!playing;setButton();schedule();});
