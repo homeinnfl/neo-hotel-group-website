@@ -1,6 +1,6 @@
 # NEO Hotel Group — Netlify website
 
-This project contains the website plus NEO's interactive events calendar. It is deployed at https://neo-hotel-group-ohio.netlify.app/ and connected to this repository for automatic production deploys from `main`.
+This project contains the website plus NEO's interactive events calendar. It is live at https://neohotelgroup.com/ (also reachable at https://neo-hotel-group-ohio.netlify.app/) and is connected to this repository for automatic production deploys from `main`.
 
 ## Deploy the automatic calendar
 
