@@ -8,7 +8,7 @@ const SETTINGS = {
     'Comfort Inn & Suites Cuyahoga Falls',
     'Home2 Suites Stow Akron',
   ],
-  MIN_ROOMS: 5,
+  MIN_ROOMS: 10,
 };
 /* ============================================ */
 
