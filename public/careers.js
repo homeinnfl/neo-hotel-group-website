@@ -23,7 +23,7 @@ form.addEventListener('submit',async event=>{
   const response=await fetch(mode==='hosted'?'/api/careers/apply':'/',{method:'POST',body:data});
   let result;
   if(mode==='hosted') {result=await response.json();if(!response.ok||result.ok!==true)throw new Error(result.error||'Your application could not be saved. Please try again.');}
-  else if(!response.ok)throw new Error('Your application could not be sent. Please try again or email rickesh@neohotelgroup.com.');
+  else if(!response.ok)throw new Error('Your application could not be sent. Please try again or email info@neohotelgroup.com.');
   const selectedRole=role.value;
   form.reset();form.hidden=true;document.querySelector('.application-heading').hidden=true;
   document.getElementById('career-success-message').textContent=`Your application for ${selectedRole} has been received. Our team will review your details and contact you if there’s a suitable opportunity.`;
