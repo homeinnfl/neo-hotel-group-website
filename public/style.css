@@ -64,3 +64,5 @@
 
 /* Keep the mobile location strip free of decorative emoji-like separators. */
 @media (max-width: 800px) { .location-strip i { display: none; } }
+.local-hero .hotel-contact a{color:var(--cream);text-decoration:underline;text-underline-offset:3px;display:inline-block;min-height:44px;line-height:44px}.local-hero .hotel-contact{margin-top:-8px}
+@media(max-width:800px){.local-hero .hotel-contact span{display:none}.local-hero .hotel-contact a{display:block;line-height:1.4;min-height:0;padding:10px 0;width:fit-content}}
