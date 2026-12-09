@@ -66,3 +66,4 @@
 @media (max-width: 800px) { .location-strip i { display: none; } }
 .local-hero .hotel-contact a{color:var(--cream);text-decoration:underline;text-underline-offset:3px;display:inline-block;min-height:44px;line-height:44px}.local-hero .hotel-contact{margin-top:-8px}
 @media(max-width:800px){.local-hero .hotel-contact span{display:none}.local-hero .hotel-contact a{display:block;line-height:1.4;min-height:0;padding:10px 0;width:fit-content}}
+.hero-image--suite{object-position:center 60%}.photo-badge{position:absolute;top:14px;right:16px;background:var(--lime);color:var(--navy);font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;line-height:1}.local-hero .renovated-tag{display:inline-block;vertical-align:middle;margin-left:10px;background:var(--lime);color:var(--navy);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;line-height:1}
